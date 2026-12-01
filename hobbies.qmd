@@ -1,0 +1,32 @@
+
+---
+title: "Hobbies"
+---
+
+Outside of school and work, I enjoy exploring my interests, 
+traveling, and spending time doing new things that 
+allow me to be creative and learn. 
+
+## Traveling
+
+I enjoy traveling because it allows me to experience 
+different cultures, explore new places, and meet new 
+people. I love learning about different lifestyles 
+and creating new memories.
+
+## Fashion
+
+I enjoy keeping up with fashion trends and discovering 
+new styles. I am especially interested in how social 
+media and marketing influence the fashion industry.I also take much intrest in
+seeing the contrast between consumer and company behavior and its results 
+on market and popularity
+
+## Hiking
+
+Living in Colorado has allowed me to explore beautiful 
+mountains and hiking trails. I enjoy spending time 
+outdoors because it helps me relax, stay active, 
+and take a break from school.
+
+![Exploring my hobbies](hobby.jpeg){width=70%}
